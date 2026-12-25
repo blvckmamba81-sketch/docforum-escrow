@@ -11,8 +11,10 @@ fund_next
 get_milestones
 get_pause_admin
 get_schedule
+get_schedules
 get_vesting
 is_paused
+next_schedule_id
 release_milestone
 release_with_attestation
 version
